@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40" role="img" aria-label="LINKEDIN">
+<title>LINKEDIN</title>
+<defs><linearGradient id="pink" x1="0" x2="1"><stop offset="0" stop-color="#e0457b"/><stop offset="1" stop-color="#ff7aa8"/></linearGradient></defs>
+<rect x="1" y="1" width="166" height="38" rx="19.0" fill="url(#pink)" stroke="#e0457b" stroke-width="1.2"/>
+<text x="84.0" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#1a0710" text-anchor="middle">in  LINKEDIN  ↗</text>
+</svg>

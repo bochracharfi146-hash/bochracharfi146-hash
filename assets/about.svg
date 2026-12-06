@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" role="img" aria-label="About Bochra">
+<title>About Bochra</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12070d"/><stop offset="1" stop-color="#22091a"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="0.1" cy="0.0" r="0.75">
+    <stop offset="0" stop-color="#e0457b" stop-opacity=".38"/>
+    <stop offset=".45" stop-color="#e0457b" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#e0457b" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#241020"/><stop offset="1" stop-color="#1b0a14"/>
+  </linearGradient>
+  <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e0457b"/><stop offset="1" stop-color="#ff7aa8"/>
+  </linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+  </pattern>
+</defs>
+<style>
+  .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .intro { animation: fade .9s ease-out backwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: .9; } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .glow { animation: glow 6s ease-in-out infinite; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="439" rx="18" fill="url(#bg)" stroke="#3d1a2e"/>
+<rect x="0.5" y="0.5" width="859" height="439" rx="18" fill="url(#grid)"/>
+<rect class="glow" x="0.5" y="0.5" width="859" height="439" rx="18" fill="url(#halo)"/>
+
+<text class="mono" x="36" y="46" font-size="11" letter-spacing="2.2" fill="#ff7aa8">01 · ABOUT</text>
+<line x1="36" y1="56" x2="62" y2="56" stroke="#e0457b" stroke-width="2"/>
+<text class="serif" x="36" y="98" font-size="36" fill="#f6e7ee">Hello, I&#x27;m Bochra<tspan fill="#e0457b">.</tspan></text>
+<text class="mono" x="824" y="46" font-size="10" letter-spacing="1.6" fill="#b08a9c" text-anchor="end">WHO · WHAT · WHY</text>
+<rect x="36" y="146" width="552" height="266" rx="14" fill="url(#card)" stroke="#3d1a2e"/>
+<circle cx="58" cy="166" r="5" fill="#ff5f74"/><circle cx="76" cy="166" r="5" fill="#ffbd5a"/><circle cx="94" cy="166" r="5" fill="#5be39a"/>
+<text class="mono" x="312" y="170" font-size="10" fill="#6f4d5f" text-anchor="middle">~/bochra — zsh</text>
+<line x1="36" y1="180" x2="588" y2="180" stroke="#3d1a2e"/>
+<text class="mono fade" style="animation-delay:0.25s" x="64" y="196" font-size="12.5" fill="#f6e7ee"><tspan fill="#e0457b">bochra@enis</tspan><tspan fill="#6f4d5f">:~$ </tspan>whoami</text>
+<text class="mono fade" style="animation-delay:0.43s" x="64" y="218" font-size="12.5" fill="#b08a9c">Bochra Charfi — CS &amp; Applied Maths engineering student</text>
+<text class="mono fade" style="animation-delay:0.61s" x="64" y="240" font-size="12.5" fill="#f6e7ee"><tspan fill="#e0457b">bochra@enis</tspan><tspan fill="#6f4d5f">:~$ </tspan>cat school.txt</text>
+<text class="mono fade" style="animation-delay:0.79s" x="64" y="262" font-size="12.5" fill="#b08a9c">ENIS · École Nationale d&#x27;Ingénieurs de Sfax · 2025 → now</text>
+<text class="mono fade" style="animation-delay:0.97s" x="64" y="284" font-size="12.5" fill="#f6e7ee"><tspan fill="#e0457b">bochra@enis</tspan><tspan fill="#6f4d5f">:~$ </tspan>cat focus.txt</text>
+<text class="mono fade" style="animation-delay:1.15s" x="64" y="306" font-size="12.5" fill="#b08a9c">mobile apps · web development · computer vision</text>
+<text class="mono fade" style="animation-delay:1.33s" x="64" y="328" font-size="12.5" fill="#f6e7ee"><tspan fill="#e0457b">bochra@enis</tspan><tspan fill="#6f4d5f">:~$ </tspan>cat values.txt</text>
+<text class="mono fade" style="animation-delay:1.51s" x="64" y="350" font-size="12.5" fill="#b08a9c">inclusion · accessibility · teamwork · rigour</text>
+<text class="mono fade" style="animation-delay:1.8s" x="64" y="372" font-size="12.5"><tspan fill="#e0457b">bochra@enis</tspan><tspan fill="#6f4d5f">:~$ </tspan></text>
+<rect class="blink" x="174" y="361" width="8" height="14" fill="#ff7aa8"/>
+<rect x="604" y="146" width="220" height="52" rx="14" fill="url(#card)" stroke="#3d1a2e"/>
+<text class="mono" x="622" y="168" font-size="10" letter-spacing="1.8" fill="#ff7aa8">BASED IN</text>
+<text class="serif" x="622" y="192" font-size="17" fill="#f6e7ee">Sfax, Tunisia</text>
+<rect x="604" y="210" width="220" height="74" rx="14" fill="url(#card)" stroke="#3d1a2e"/>
+<text class="mono" x="622" y="232" font-size="10" letter-spacing="1.8" fill="#ff7aa8">SPEAKS</text>
+<text class="serif" x="622" y="256" font-size="17" fill="#f6e7ee">Arabic · French</text>
+<text class="serif" x="622" y="278" font-size="17" fill="#f6e7ee">English · Italian</text>
+<rect x="604" y="296" width="220" height="52" rx="14" fill="url(#card)" stroke="#3d1a2e"/>
+<text class="mono" x="622" y="318" font-size="10" letter-spacing="1.8" fill="#ff7aa8">COMMUNITY</text>
+<text class="serif" x="622" y="342" font-size="17" fill="#f6e7ee">IEEE ENIS Student</text>
+
+</svg>
