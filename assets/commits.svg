@@ -17,7 +17,7 @@
 <line x1="36" y1="56" x2="62" y2="56" stroke="#e0457b" stroke-width="2"/>
 <text class="serif" x="36" y="98" font-size="36" fill="#f6e7ee">A year of building<tspan fill="#e0457b">.</tspan></text>
 <text class="serif" x="36" y="124" font-size="15" font-style="italic" fill="#b08a9c">One square at a time.</text>
-<text class="mono" x="824" y="46" font-size="10" letter-spacing="1.6" fill="#b08a9c" text-anchor="end"><tspan fill="#5be39a" style="animation: pulse 2s infinite">●</tspan> LIVE · UPDATED 11 DEC 2026</text>
+<text class="mono" x="824" y="46" font-size="10" letter-spacing="1.6" fill="#b08a9c" text-anchor="end"><tspan fill="#5be39a" style="animation: pulse 2s infinite">●</tspan> LIVE · UPDATED 12 DEC 2026</text>
 <rect x="36" y="146" width="788" height="170" rx="14" fill="url(#card)" stroke="#3d1a2e"/>
 <rect x="84.0" y="186.0" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2025-12-07</title></rect>
 <text class="mono" x="84.0" y="176" font-size="9.5" fill="#b08a9c">Dec</text>
@@ -332,7 +332,7 @@
 <rect x="655.2" y="267.6" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-10-03</title></rect>
 <rect x="668.8" y="186.0" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-10-04</title></rect>
 <text class="mono" x="668.8" y="176" font-size="9.5" fill="#b08a9c">Oct</text>
-<rect x="668.8" y="199.6" width="10.5" height="10.5" rx="2.4" fill="#8f2453"><title>2 on 2026-10-05</title></rect>
+<rect x="668.8" y="199.6" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-10-05</title></rect>
 <rect x="668.8" y="213.2" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-10-06</title></rect>
 <rect x="668.8" y="226.8" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-10-07</title></rect>
 <rect x="668.8" y="240.4" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-10-08</title></rect>
@@ -401,6 +401,7 @@
 <rect x="791.2" y="226.8" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-12-09</title></rect>
 <rect x="791.2" y="240.4" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-12-10</title></rect>
 <rect x="791.2" y="254.0" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-12-11</title></rect>
+<rect x="791.2" y="267.6" width="10.5" height="10.5" rx="2.4" fill="#2a1220"><title>0 on 2026-12-12</title></rect>
 <text class="mono" x="74" y="208.6" font-size="9.5" fill="#b08a9c" text-anchor="end">Mon</text>
 <text class="mono" x="74" y="235.8" font-size="9.5" fill="#b08a9c" text-anchor="end">Wed</text>
 <text class="mono" x="74" y="263.0" font-size="9.5" fill="#b08a9c" text-anchor="end">Fri</text>
@@ -413,15 +414,15 @@
 <text class="mono" x="744" y="299.2" font-size="9.5" fill="#b08a9c">More</text>
 <rect x="36.0" y="332" width="121.3" height="104" rx="12" fill="url(#card)" stroke="#3d1a2e"/>
 <text class="mono" x="52.0" y="356" font-size="9" letter-spacing="1.2" fill="#ff7aa8">CONTRIBUTIONS</text>
-<text class="serif" x="52.0" y="398" font-size="32" fill="#f6e7ee">28</text>
+<text class="serif" x="52.0" y="398" font-size="32" fill="#f6e7ee">26</text>
 <text class="mono" x="52.0" y="420" font-size="9" fill="#b08a9c">last 12 months</text>
 <rect x="169.3" y="332" width="121.3" height="104" rx="12" fill="url(#card)" stroke="#3d1a2e"/>
 <text class="mono" x="185.3" y="356" font-size="9" letter-spacing="1.2" fill="#ff7aa8">COMMITS</text>
-<text class="serif" x="185.3" y="398" font-size="32" fill="#f6e7ee">16</text>
+<text class="serif" x="185.3" y="398" font-size="32" fill="#f6e7ee">15</text>
 <text class="mono" x="185.3" y="420" font-size="9" fill="#b08a9c">last 12 months</text>
 <rect x="302.7" y="332" width="121.3" height="104" rx="12" fill="url(#card)" stroke="#3d1a2e"/>
 <text class="mono" x="318.7" y="356" font-size="9" letter-spacing="1.2" fill="#ff7aa8">ACTIVE DAYS</text>
-<text class="serif" x="318.7" y="398" font-size="32" fill="#f6e7ee">5</text>
+<text class="serif" x="318.7" y="398" font-size="32" fill="#f6e7ee">4</text>
 <text class="mono" x="318.7" y="420" font-size="9" fill="#b08a9c">last 12 months</text>
 <rect x="436.0" y="332" width="121.3" height="104" rx="12" fill="url(#card)" stroke="#3d1a2e"/>
 <text class="mono" x="452.0" y="356" font-size="9" letter-spacing="1.2" fill="#ff7aa8">LONGEST STREAK</text>
@@ -433,6 +434,6 @@
 <text class="mono" x="585.3" y="420" font-size="9" fill="#b08a9c">days in a row</text>
 <rect x="702.7" y="332" width="121.3" height="104" rx="12" fill="url(#card)" stroke="#3d1a2e"/>
 <text class="mono" x="718.7" y="356" font-size="9" letter-spacing="1.2" fill="#ff7aa8">PUBLIC REPOS</text>
-<text class="serif" x="718.7" y="398" font-size="32" fill="#f6e7ee">2</text>
+<text class="serif" x="718.7" y="398" font-size="32" fill="#f6e7ee">1</text>
 <text class="mono" x="718.7" y="420" font-size="9" fill="#b08a9c">and counting</text>
 </svg>
